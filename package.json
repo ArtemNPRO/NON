@@ -1,0 +1,16 @@
+{
+  "name": "skills-3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Skills 3 — футуристичное RPG-дерево навыков для развития в реальной жизни",
+  "type": "module",
+  "scripts": {
+    "start": "http-server -p 8123 -c-1 .",
+    "dev": "http-server -p 8123 -c-1 .",
+    "verify": "node scripts/verify.mjs",
+    "shot": "node scripts/shot.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}
